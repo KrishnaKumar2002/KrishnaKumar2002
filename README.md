@@ -114,136 +114,6 @@ print(me.say_hi())
 
 ---
 
-## 🧭 SWOT Snapshot (For Recruiters & Collaborators)
-
-<div align="center">
-
-| | Key Highlights |
-|:--|:---------------|
-| **💪 Strengths** | End-to-end builder across **R&D → Production**: GenAI/RAG/Multi-Agent AI, Cloud-Native DevOps (AWS, Podman, Traefik, Prometheus), Full-Stack (TypeScript, NestJS, AngularJS, React, Python), and XR/Digital Twins. Proven delivery at **Siemens**, **Bosch**, and **ISRO**, backed by **2× national hackathon wins**. |
-| **🌱 Weaknesses / Growth Areas** | Actively advancing **German from A1** toward B1/B2 while living and studying in Germany; continuously deepening expertise in large-scale European enterprise systems and distributed cloud architectures. |
-| **🚀 Opportunities** | Pursuing **M.Sc. Computer Science @ TU Dresden**, contributing to **Siemens Foundational Tech R&D**, and part of the **YETI Fellowship** — well-positioned for Working Student, Master's Thesis, Research, and GenAI/Cloud-Native engineering roles across Germany & the EU. |
-| **🛡️ Threats / How I Mitigate** | Rapidly evolving AI & cloud ecosystems and balancing full-time graduate study with engineering work — mitigated through disciplined prioritization, hands-on open-source shipping, continuous certifications, and staying close to production metrics. |
-
-</div>
-
----
-
-## 🌍 Languages
-
-<div align="center">
-
-| Language | Proficiency |
-|:---------|:------------|
-| **Tamil** | Native or Bilingual |
-| **English** | Professional Working |
-| **German** | **A1** (Actively learning) |
-| **Hindi** | Elementary |
-
-</div>
-
----
-
-## 🎓 Education Journey
-
-<div align="center">
-
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│                                                                              │
-│   TU Dresden, Germany                               Apr 2026 – Ongoing      │
-│   M.Sc. Computer Science  [DE]                                               │
-│                                                                              │
-│   Government College of Technology, Coimbatore      Nov 2021 – Mar 2024     │
-│   B.E. Computer Science & Engineering                                        │
-│   CGPA: 8.98 / 10.0                                                         │
-│                                                                              │
-│   Government College of Engineering, Salem          Oct 2020 – Nov 2021     │
-│   B.E. Computer Science & Engineering                                        │
-│                                                                              │
-│   Velammal Matric. Higher Secondary School, Ponneri 2018 – 2020             │
-│   HSE (Computer Science)                                                     │
-│                                                                              │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
-
-</div>
-
----
-
-## 🛠️ Tech Arsenal
-
-<div align="center">
-
-### 💻 Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-
-### 🌐 Frontend & Backend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![AngularJS](https://img.shields.io/badge/AngularJS-E23237?style=for-the-badge&logo=angularjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring_MVC-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### 🧠 AI / ML / GenAI
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
-![CrewAI](https://img.shields.io/badge/CrewAI-FF5733?style=for-the-badge&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_Sonnet-CC785C?style=for-the-badge&logo=anthropic&logoColor=white)
-![Mistral](https://img.shields.io/badge/Mistral_AI-FF7000?style=for-the-badge&logoColor=white)
-
-### ☁️ Cloud, Data & Streaming
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Podman](https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white)
-![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge&logo=traefikproxy&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
-
-### 🥽 XR / 3D / Digital Twins
-![Unity](https://img.shields.io/badge/Unity_3D-000000?style=for-the-badge&logo=unity&logoColor=white)
-![Meta](https://img.shields.io/badge/Meta_Oculus_SDK-1C1E20?style=for-the-badge&logo=meta&logoColor=white)
-![Autodesk](https://img.shields.io/badge/Autodesk_APS%2FACC-0696D7?style=for-the-badge&logo=autodesk&logoColor=white)
-![Photon](https://img.shields.io/badge/Photon_Engine-004880?style=for-the-badge&logoColor=white)
-![3D](https://img.shields.io/badge/3D_Modelling-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
-
-### 📊 Analytics, DevOps & Tools
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Loki](https://img.shields.io/badge/Grafana_Loki-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Perses](https://img.shields.io/badge/Perses-1D4ED8?style=for-the-badge&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-
-</div>
-
----
-
 ## 💼 Experience Timeline
 
 <div align="center">
@@ -378,6 +248,79 @@ print(me.say_hi())
 
 ---
 
+## 🛠️ Tech Arsenal
+
+<div align="center">
+
+### 💻 Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+
+### 🌐 Frontend & Backend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![AngularJS](https://img.shields.io/badge/AngularJS-E23237?style=for-the-badge&logo=angularjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring_MVC-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### 🧠 AI / ML / GenAI
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF5733?style=for-the-badge&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_Sonnet-CC785C?style=for-the-badge&logo=anthropic&logoColor=white)
+![Mistral](https://img.shields.io/badge/Mistral_AI-FF7000?style=for-the-badge&logoColor=white)
+
+### ☁️ Cloud, Data & Streaming
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Podman](https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white)
+![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge&logo=traefikproxy&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
+
+### 🥽 XR / 3D / Digital Twins
+![Unity](https://img.shields.io/badge/Unity_3D-000000?style=for-the-badge&logo=unity&logoColor=white)
+![Meta](https://img.shields.io/badge/Meta_Oculus_SDK-1C1E20?style=for-the-badge&logo=meta&logoColor=white)
+![Autodesk](https://img.shields.io/badge/Autodesk_APS%2FACC-0696D7?style=for-the-badge&logo=autodesk&logoColor=white)
+![Photon](https://img.shields.io/badge/Photon_Engine-004880?style=for-the-badge&logoColor=white)
+![3D](https://img.shields.io/badge/3D_Modelling-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
+
+### 📊 Analytics, DevOps & Tools
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Loki](https://img.shields.io/badge/Grafana_Loki-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Perses](https://img.shields.io/badge/Perses-1D4ED8?style=for-the-badge&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+
+</div>
+
+---
+
 ## 🏆 Achievements Hall of Fame
 
 <div align="center">
@@ -431,6 +374,86 @@ print(me.say_hi())
 
 ---
 
+## 🎓 Education Journey
+
+<div align="center">
+
+```
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                                                                              │
+│   TU Dresden, Germany                               Apr 2026 – Ongoing      │
+│   M.Sc. Computer Science  [DE]                                               │
+│                                                                              │
+│   Government College of Technology, Coimbatore      Nov 2021 – Mar 2024     │
+│   B.E. Computer Science & Engineering                                        │
+│   CGPA: 8.98 / 10.0                                                         │
+│                                                                              │
+│   Government College of Engineering, Salem          Oct 2020 – Nov 2021     │
+│   B.E. Computer Science & Engineering                                        │
+│                                                                              │
+│   Velammal Matric. Higher Secondary School, Ponneri 2018 – 2020             │
+│   HSE (Computer Science)                                                     │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+```
+
+</div>
+
+---
+
+## 📜 Certifications
+
+<div align="center">
+
+| Certificate | Issuer | Date |
+|:------------|:-------|:-----|
+| ❄️ Data Engineering with Snowflake | Snowflake | Apr 2025 |
+| 🤖 Generative AI and LLMs: Architecture & Data Preparation | IBM | Nov 2024 |
+| ☁️ Building Data Lakes on AWS | Amazon Web Services | Nov 2024 |
+| 🌐 Google Cloud: Neo4j, Data/ML/AI, Infrastructure, Essentials | Google Cloud | 2022–2025 |
+| ⚙️ Siemens Mechatronics Systems Certification (SMSCP) | Siemens | Jan–Aug 2023 |
+| 🐍 Full Stack with Python | GUVI | Jun 2023 |
+| 📷 Image Processing using Matlab | Online | — |
+| 📊 Probability for Data Science | Online | — |
+| 🔍 Search Engine Optimization Tutorial | Online | — |
+| 🔄 Apache Kafka for Absolute Beginners | Online | — |
+| 🐍 Python Programming for Beginners – 100 Easy Steps | Online | — |
+| 📈 Advanced Excel | Online | — |
+
+</div>
+
+---
+
+## 🧭 SWOT Snapshot (For Recruiters & Collaborators)
+
+<div align="center">
+
+| | Key Highlights |
+|:--|:---------------|
+| **💪 Strengths** | End-to-end builder across **R&D → Production**: GenAI/RAG/Multi-Agent AI, Cloud-Native DevOps (AWS, Podman, Traefik, Prometheus), Full-Stack (TypeScript, NestJS, AngularJS, React, Python), and XR/Digital Twins. Proven delivery at **Siemens**, **Bosch**, and **ISRO**, backed by **2× national hackathon wins**. |
+| **🌱 Weaknesses / Growth Areas** | Actively advancing **German from A1** toward B1/B2 while living and studying in Germany; continuously deepening expertise in large-scale European enterprise systems and distributed cloud architectures. |
+| **🚀 Opportunities** | Pursuing **M.Sc. Computer Science @ TU Dresden**, contributing to **Siemens Foundational Tech R&D**, and part of the **YETI Fellowship** — well-positioned for Working Student, Master's Thesis, Research, and GenAI/Cloud-Native engineering roles across Germany & the EU. |
+| **🛡️ Threats / How I Mitigate** | Rapidly evolving AI & cloud ecosystems and balancing full-time graduate study with engineering work — mitigated through disciplined prioritization, hands-on open-source shipping, continuous certifications, and staying close to production metrics. |
+
+</div>
+
+---
+
+## 🌍 Languages
+
+<div align="center">
+
+| Language | Proficiency |
+|:---------|:------------|
+| **Tamil** | Native or Bilingual |
+| **English** | Professional Working |
+| **German** | **A1** (Actively learning) |
+| **Hindi** | Elementary |
+
+</div>
+
+---
+
 ## 📊 GitHub Stats & Activity
 
 <div align="center">
@@ -467,29 +490,6 @@ print(me.say_hi())
 
 ---
 
-## 📜 Certifications
-
-<div align="center">
-
-| Certificate | Issuer | Date |
-|:------------|:-------|:-----|
-| ❄️ Data Engineering with Snowflake | Snowflake | Apr 2025 |
-| 🤖 Generative AI and LLMs: Architecture & Data Preparation | IBM | Nov 2024 |
-| ☁️ Building Data Lakes on AWS | Amazon Web Services | Nov 2024 |
-| 🌐 Google Cloud: Neo4j, Data/ML/AI, Infrastructure, Essentials | Google Cloud | 2022–2025 |
-| ⚙️ Siemens Mechatronics Systems Certification (SMSCP) | Siemens | Jan–Aug 2023 |
-| 🐍 Full Stack with Python | GUVI | Jun 2023 |
-| 📷 Image Processing using Matlab | Online | — |
-| 📊 Probability for Data Science | Online | — |
-| 🔍 Search Engine Optimization Tutorial | Online | — |
-| 🔄 Apache Kafka for Absolute Beginners | Online | — |
-| 🐍 Python Programming for Beginners – 100 Easy Steps | Online | — |
-| 📈 Advanced Excel | Online | — |
-
-</div>
-
----
-
 ## 🤝 Open to Collaboration & Interaction
 
 I'm always happy to connect, collaborate, and exchange ideas with engineers, researchers, recruiters, and builders—especially around:
@@ -519,4 +519,3 @@ I'm always happy to connect, collaborate, and exchange ideas with engineers, res
 </a>
 
 </div>
-
