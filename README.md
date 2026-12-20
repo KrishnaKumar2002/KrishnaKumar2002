@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ANIMATED HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,30:0a0a1a,60:0d2137,100:051937&height=220&section=header&text=Krishna%20Kumar%20M&fontSize=55&fontColor=00D9FF&animation=fadeIn&fontAlignY=38&desc=Building%20the%20Future%20with%20GenAI%20%C2%B7%20Cloud%20%C2%B7%20XR%20%C2%B7%20Digital%20Twins&descAlignY=60&descColor=7dd3fc&descSize=17" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,30:0a0a1a,60:0d2137,100:051937&height=220&section=header&text=Krishna%20Kumar%20Manivannan&fontSize=46&fontColor=00D9FF&animation=fadeIn&fontAlignY=38&desc=Building%20the%20Future%20with%20GenAI%20%C2%B7%20Cloud%20%C2%B7%20XR%20%C2%B7%20Digital%20Twins&descAlignY=62&descColor=7dd3fc&descSize=17" alt="Krishna Kumar Manivannan - Software Engineer, GenAI, Cloud, XR and Digital Twins Banner" />
 
 <br/>
 
@@ -12,30 +12,36 @@
 
 <!-- BADGE ROW - emoji-free URLs, clean rendering -->
 <a href="https://github.com/KrishnaKumar2002">
-  <img src="https://komarev.com/ghpvc/?username=KrishnaKumar2002&style=for-the-badge&color=00D9FF&labelColor=0D1117&label=PROFILE+VIEWS" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=KrishnaKumar2002&style=for-the-badge&color=00D9FF&labelColor=0D1117&label=PROFILE+VIEWS" alt="Krishna Kumar Manivannan GitHub Profile Views"/>
 </a>
 &nbsp;&nbsp;
 <a href="https://github.com/KrishnaKumar2002?tab=followers">
-  <img src="https://img.shields.io/github/followers/KrishnaKumar2002?style=for-the-badge&color=00D9FF&labelColor=0D1117&label=FOLLOWERS&logo=github&logoColor=white" alt="Followers"/>
+  <img src="https://img.shields.io/github/followers/KrishnaKumar2002?style=for-the-badge&color=00D9FF&labelColor=0D1117&label=FOLLOWERS&logo=github&logoColor=white" alt="GitHub Followers"/>
 </a>
 &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/krishna-kumar-m">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-00D9FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-00D9FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="Connect with Krishna Kumar Manivannan on LinkedIn"/>
 </a>
 &nbsp;&nbsp;
-<img src="https://img.shields.io/badge/TU%20Dresden-M.Sc.%20CS%20%C2%B7%20Apr%202026-FF6B6B?style=for-the-badge&logo=academia&logoColor=white&labelColor=0D1117" alt="TU Dresden"/>
+<img src="https://img.shields.io/badge/TU%20Dresden-M.Sc.%20CS%20%C2%B7%20Apr%202026-FF6B6B?style=for-the-badge&logo=academia&logoColor=white&labelColor=0D1117" alt="M.Sc. Computer Science at TU Dresden"/>
 &nbsp;&nbsp;
 <a href="https://krishnakumarmanivannan.my.canva.site/">
-  <img src="https://img.shields.io/badge/Website-Personal%20Site-00D9FF?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=0D1117" alt="Personal Website"/>
+  <img src="https://img.shields.io/badge/Portfolio-Website-00D9FF?style=for-the-badge&logo=canva&logoColor=white&labelColor=0D1117" alt="Krishna Kumar Manivannan Portfolio Website on Canva"/>
 </a>
 
 <br/><br/>
+
+# Krishna Kumar Manivannan
+
+**Software Engineer · M.Sc. Computer Science @ TU Dresden · Working Student @ Siemens (Munich) · YETI Fellow**
+
+Building scalable, production-grade systems across **Generative AI**, **Multi-Agent AI**, **RAG**, **Cloud-Native DevOps** (AWS, Podman, Traefik, Prometheus), **Full-Stack Engineering** (TypeScript, NestJS, AngularJS, React, Python), **XR**, and **Digital Twins**. Based in **Dresden / Munich, Germany**, with prior engineering impact across **Siemens** (1,300+ global sites), **Bosch**, **ISRO**, and **2× National Hackathon wins**.
 
 </div>
 
 ---
 
-## <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="28px"/> &nbsp;`whoami`
+## <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="28px" alt="Waving hand"/> &nbsp;`whoami`
 
 <img align="right" alt="Coding GIF" width="370" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
 
@@ -56,7 +62,8 @@ class KrishnaKumar:
         self.studies     = "M.Sc. CS @ TU Dresden (Since Apr 2026) DE"
         self.location    = ["Dresden, Germany", "Munich, Germany"]
         self.education   = "B.E. CSE - GCT Coimbatore | CGPA: 8.98/10"
-        self.languages   = ["Tamil", "English", "German", "Hindi"]
+        self.languages   = ["Tamil (Native)", "English (Professional)",
+                            "German (A1)", "Hindi (Elementary)"]
         self.stack       = ["LLMs", "RAG", "LSTM", "CrewAI", "React",
                             "AngularJS", "NestJS", "TypeScript", "Python",
                             "AWS", "Kafka", "Snowflake", "Unity3D",
@@ -84,9 +91,56 @@ print(me.say_hi())
 - 🎖️ **Top 200 Siemens Scholar** nationwide & **Robert Bosch Smart Student Awardee**
 - 📊 Reduced asset downtime by **50%+** with Autoencoder-based anomaly detection @ Siemens
 - 💡 Achieved **92%+ accuracy** in occupancy & energy forecasting across global Siemens sites
-- 📫 **krishnamanivannan2002@gmail.com** &nbsp;|&nbsp; **cmkkcse@gmail.com** &nbsp;|&nbsp; 🌐 [Portfolio](https://krishna-kumar-portfolioshowcase.lovable.app) &nbsp;|&nbsp; 🔗 [Personal Site](https://krishnakumarmanivannan.my.canva.site/)
+- 📫 **krishnamanivannan2002@gmail.com** &nbsp;|&nbsp; **cmkkcse@gmail.com** &nbsp;|&nbsp; 🌐 [Personal Website](https://krishnakumarmanivannan.my.canva.site/)
 
 <br clear="right"/>
+
+---
+
+## 📊 Impact at a Glance
+
+<div align="center">
+
+| Metric | Impact | Context |
+|:------:|:-------|:--------|
+| **`1,300+`** | Global sites validated continuously | Serverless rule-based Data Quality Framework (Python, AWS Lambda) @ Siemens |
+| **`92%+`** | Forecasting accuracy achieved | LSTM & Prophet occupancy/energy forecasting across HVAC & microgrids @ Siemens |
+| **`50%+`** | Asset downtime reduction | Dynamic Autoencoder anomaly detection with adaptive thresholding @ Siemens |
+| **`1,000+`** | Customer visits automated / year | End-to-end visit lifecycle automation, task routing & dashboards @ Siemens |
+| **`2×`** | National Hackathon Winner | Smart India Hackathon 2022 · ISRO Space Hackathon 2023 |
+| **`Top 200`** | Siemens Scholar nationwide | 2021–2024 · Robert Bosch Smart Student Awardee · `8.98/10` B.E. CSE CGPA |
+
+</div>
+
+---
+
+## 🧭 SWOT Snapshot (For Recruiters & Collaborators)
+
+<div align="center">
+
+| | Key Highlights |
+|:--|:---------------|
+| **💪 Strengths** | End-to-end builder across **R&D → Production**: GenAI/RAG/Multi-Agent AI, Cloud-Native DevOps (AWS, Podman, Traefik, Prometheus), Full-Stack (TypeScript, NestJS, AngularJS, React, Python), and XR/Digital Twins. Proven delivery at **Siemens**, **Bosch**, and **ISRO**, backed by **2× national hackathon wins**. |
+| **🌱 Weaknesses / Growth Areas** | Actively advancing **German from A1** toward B1/B2 while living and studying in Germany; continuously deepening expertise in large-scale European enterprise systems and distributed cloud architectures. |
+| **🚀 Opportunities** | Pursuing **M.Sc. Computer Science @ TU Dresden**, contributing to **Siemens Foundational Tech R&D**, and part of the **YETI Fellowship** — well-positioned for Working Student, Master's Thesis, Research, and GenAI/Cloud-Native engineering roles across Germany & the EU. |
+| **🛡️ Threats / How I Mitigate** | Rapidly evolving AI & cloud ecosystems and balancing full-time graduate study with engineering work — mitigated through disciplined prioritization, hands-on open-source shipping, continuous certifications, and staying close to production metrics. |
+
+</div>
+
+---
+
+## 🌍 Languages
+
+<div align="center">
+
+| Language | Proficiency |
+|:---------|:------------|
+| **Tamil** | Native or Bilingual |
+| **English** | Professional Working |
+| **German** | **A1** (Actively learning) |
+| **Hindi** | Elementary |
+
+</div>
 
 ---
 
@@ -295,22 +349,30 @@ print(me.say_hi())
 | Project | Description | Tech Stack |
 |:--------|:------------|:-----------|
 | ⚙️ **BEOS Modernization @ Siemens** | Modernizing deployment & runtime config for the Building Energy Optimization System (no rebuilds): migrating container stack & CLI from Docker to rootless Podman (health checks, secrets, approved registry), dynamic Traefik proxy routing & runtime config API, auto-discovered Prometheus health metrics with Loki/InfluxDB & Grafana → Perses dashboards, plus response caching, loading states & cross-field validation | TypeScript, NestJS, AngularJS, Podman, Traefik, Prometheus, Loki, InfluxDB, Perses |
+| 🧩 **[Siemens Project Configuration](https://github.com/KrishnaKumar2002/Siemens-project-configuration)** | Single-page web application for configuring project settings using Angular standalone components and the official open-source Siemens Element UI Design System with interactive forms and dark/light theme | Angular, TypeScript, Siemens Element UI |
 | 🧠 **GAVATAR Digital Twin** | Global cloud-connected XR + AI platform for smart buildings — BIM, AI agents, occupancy forecasting | React, Node.js, APS/ACC, CrewAI, Kafka, Snowflake |
-| 📈 **Occupancy Forecasting & AI Query Assistant** | Multi-level (floor, building, location, country) occupancy forecasting capturing daily/weekly/monthly/yearly seasonality, paired with an LLM + RAG chatbot for natural-language analytics over large occupancy datasets | Python, LSTM, Facebook Prophet, LLM, RAG |
+| 🌳 **[Vectorless RAG (PageIndex)](https://github.com/KrishnaKumar2002/Vectorless-RAG)** | Tree-based Retrieval-Augmented Generation where an LLM reasons directly over document structure with no vector DB — 98.7% FinanceBench | Python, FastAPI, Async, Docker, LLM |
+| 🔗 **[A2A & MCP Multi-AI Orchestration](https://github.com/KrishnaKumar2002/A2A-MCP-Multi-AI-Orchestration)** | Multi-agent orchestration combining Agent-to-Agent (A2A) communication and Model Context Protocol (MCP) | Python, Multi-Agent AI, A2A, MCP |
+| 📖 **[StoryForge GPT-2](https://github.com/KrishnaKumar2002/storyforge-gpt2)** | From-scratch GPT-2 pre-training and interactive story generation on TinyStories with AdamW and cosine LR scheduling | PyTorch, Transformers, Python |
+| 🦾 **[DiNeROS UR5e Sorting Coordinator](https://github.com/KrishnaKumar2002/dineros-ur5e-sorting-coordinator)** | Reactive DiNeROS Petri-net coordinator and ROS 2 callbacks for deadlock-free UR5e mobile sorting and autonomous battery recharging | ROS 2, Petri Nets, Python, Robotics |
+| 🤖 **[Vision-Language-Action Robotic Manipulation](https://github.com/KrishnaKumar2002/Vision-Language-Action-Robotic-Manipulation)** | Embodied AI robotic manipulation exploring Vision-Language-Action (VLA) models | Python, VLA, Robotics, AI |
+| 🔐 **[DoH-LoRA LLM Fine-Tuning](https://github.com/KrishnaKumar2002/DoH-LoRA-Parameter-Efficient-LLM-Fine-Tuning-for-DoH-Traffic-Detection)** | Parameter-efficient LoRA fine-tuning on TinyLlama-1.1B with TurboQuant compression, mixed-precision training, Flash Attention & Streamlit UI for DoH traffic detection | PyTorch, LoRA, TinyLlama, Streamlit |
+| 📈 **[Occupancy Forecasting & AI Query Assistant](https://github.com/KrishnaKumar2002/Time-Series-Forecasting-App-using-Prophet)** | Multi-level (floor, building, location, country) occupancy forecasting capturing daily/weekly/monthly/yearly seasonality, paired with an LLM + RAG chatbot for natural-language analytics over large occupancy datasets | Python, LSTM, Facebook Prophet, LLM, RAG |
 | ⚡ **Time Series Energy Forecasting** | LSTM models forecasting peak load, energy usage & demand shifting across HVAC and microgrids — achieved 92%+ accuracy for smarter energy planning and lower operational costs | Python, LSTM, Time Series |
-| 🚨 **Asset Anomaly Detection System** | Dynamic Autoencoder-based anomaly detection with adaptive per-parameter thresholding & multi-parameter reconstruction analysis; integrated into a Streamlit app for Excel uploads and interactive reconstruction-error visualizations | Python, Autoencoders, Streamlit |
+| 🚨 **[Asset Anomaly Detection System](https://github.com/KrishnaKumar2002/Anomaly-detection-using-AutoEncoder)** | Dynamic Autoencoder-based anomaly detection with adaptive per-parameter thresholding & multi-parameter reconstruction analysis; integrated into a Streamlit app for Excel uploads and interactive reconstruction-error visualizations | Python, Autoencoders, Streamlit |
 | ✅ **Global Data Quality Framework** | Modular, extensible rule-based validation framework across 1,300+ global Siemens sites with serverless batch processing, configurable frequencies & automated ticket/alert generation on violations | Python, AWS Lambda |
 | 🤝 **Customer Visit Flow Automation** | Automated end-to-end customer visit lifecycle — requirement collection, expertise-based task assignment, email & calendar blocking, automated follow-ups, and interactive engagement dashboards | Automation, Email/Calendar APIs, Dashboards |
 | 🛡️ **Fileless Malware Detection** | In-memory threat detection via RAM dump analysis, behavior profiling & virtual reboot remediation | Python, PowerShell, Volatility, VBScript, ML |
-| 🗺️ **DigiPIN – Digital Address Code** | Nationwide geolocation address system — adopted by India's Dept. of Post as DigiPIN | Python, Flask, QGIS, GeoJSON, Google Maps API |
+| 🗺️ **[DigiPIN – Digital Address Code](https://github.com/KrishnaKumar2002/digipin)** | Nationwide geo-coded addressing system ("Address as a Service") developed by India Post with IIT Hyderabad & NRSC, ISRO | Python, Flask, QGIS, GeoJSON, Google Maps API |
 | 🛰️ **NTRIP Server Caster @ ISRO** | Decimeter-precision GPS via PUB/SUB GNSS streaming with fault-tolerant architecture | Kafka, MQTT, Python, GNSS, GIS |
-| 🤖 **ATS Resume + Interview Bot** | GenAI resume builder + LLM interview bot with multi-skill proctored assessments | Claude Sonnet 3.5, Mistral, AWS Bedrock, FastAPI |
-| 👀 **Malpractice-Free Proctoring System** | Client-side real-time proctoring detecting malpractice directly in the browser with central alert monitoring for live interviews and assessments | TensorFlow.js, JavaScript |
+| 🤖 **[ATS Resume + Interview Bot](https://github.com/KrishnaKumar2002/Resume_Builder_APIs)** | GenAI resume builder + LLM interview bot with multi-skill proctored assessments ([PDF Chatbot on AWS Bedrock](https://github.com/KrishnaKumar2002/PDF-Chatbot-using-AWS-Bedrock--Claude--llama2)) | Claude Sonnet 3.5, Mistral, AWS Bedrock, FastAPI |
+| 👀 **[Malpractice-Free Proctoring System](https://github.com/KrishnaKumar2002/proctoring-app)** | Client-side real-time proctoring detecting malpractice directly in the browser with central alert monitoring ([EyeBallTracking](https://github.com/KrishnaKumar2002/EyeBallTracking)) | TensorFlow.js, JavaScript |
 | 🥽 **XR Multiplayer Onboarding App @ Bosch** | Enterprise multiplayer VR onboarding & induction experience with realistic 3D Meta Avatars, live audio lip-sync, and real-time voice/text collaboration for Bosch NE-EM | Oculus Meta Quest, Photon Engine, C# |
 | 🌍 **Geospatial Optimizer @ ISRO Bhuvan** | Large-scale spatial data catalog & retrieval pipeline for ISRO's Bhuvan platform | QGIS, ArcGIS, Python, OpenStreetMap |
 | 🏙️ **Smart City ML Analytics (Qatar)** | YOLO-based real-time surveillance + edge-deployed fault detection | YOLO, Python, Random Forest, Spring MVC, Java |
 | ⚡ **NX Power Monitoring IoT Add-ons** | Add-on features and ML integration for Siemens NX Power Monitoring IoT application | Java, IoT, ML |
 | 🚄 **Autonomous Train Signal Streaming (France)** | Real-time streaming, integrity tracking & dashboarding for daily autonomous train signal updates (CSV/JSON/logs) uploaded to AWS | Python, PostgreSQL, Kafka, Fluent-bit, Grafana, Splunk, AWS |
+| 🏭 **[OHT Vehicle Degradation Detection](https://github.com/KrishnaKumar2002/OHT-Vehicle-Degradation-Detection-System)** | Industrial predictive maintenance and degradation detection for Overhead Hoist Transport (OHT) vehicles | Python, ML, Predictive Maintenance |
 
 </div>
 
@@ -323,43 +385,43 @@ print(me.say_hi())
 <table>
 <tr>
 <td align="center">
-  <img src="https://img.shields.io/badge/WINNER-Smart%20India%20Hackathon%202022-FFD700?style=for-the-badge&labelColor=1a1a2e&logo=trophy&logoColor=FFD700"/>
+  <img src="https://img.shields.io/badge/WINNER-Smart%20India%20Hackathon%202022-FFD700?style=for-the-badge&labelColor=1a1a2e&logo=trophy&logoColor=FFD700" alt="Winner - Smart India Hackathon 2022"/>
   <br/><sub>Ministry of Education Innovation Cell</sub>
 </td>
 <td align="center">
-  <img src="https://img.shields.io/badge/WINNER-ISRO%20Space%20Hackathon%202023-FFD700?style=for-the-badge&labelColor=1a1a2e&logo=rocket&logoColor=FFD700"/>
+  <img src="https://img.shields.io/badge/WINNER-ISRO%20Space%20Hackathon%202023-FFD700?style=for-the-badge&labelColor=1a1a2e&logo=rocket&logoColor=FFD700" alt="Winner - ISRO Space Hackathon 2023"/>
   <br/><sub>IISF Ahmedabad · ISRO</sub>
 </td>
 <td align="center">
-  <img src="https://img.shields.io/badge/FINALIST-KAVACH%20CyberSec%202023-C0C0C0?style=for-the-badge&labelColor=1a1a2e&logo=shield&logoColor=C0C0C0"/>
+  <img src="https://img.shields.io/badge/FINALIST-KAVACH%20CyberSec%202023-C0C0C0?style=for-the-badge&labelColor=1a1a2e&logo=shield&logoColor=C0C0C0" alt="Finalist - KAVACH CyberSec 2023"/>
   <br/><sub>AICTE & Bureau of Police R&D</sub>
 </td>
 </tr>
 <tr>
 <td align="center">
-  <img src="https://img.shields.io/badge/FINALIST-Smart%20India%20Hackathon%202023-C0C0C0?style=for-the-badge&labelColor=1a1a2e&logo=code&logoColor=C0C0C0"/>
+  <img src="https://img.shields.io/badge/FINALIST-Smart%20India%20Hackathon%202023-C0C0C0?style=for-the-badge&labelColor=1a1a2e&logo=code&logoColor=C0C0C0" alt="Finalist - Smart India Hackathon 2023"/>
   <br/><sub>Ministry of Education</sub>
 </td>
 <td align="center">
-  <img src="https://img.shields.io/badge/TOP%20200-Siemens%20Scholar%20Nationwide-00D9FF?style=for-the-badge&labelColor=1a1a2e&logo=siemens&logoColor=00D9FF"/>
+  <img src="https://img.shields.io/badge/TOP%20200-Siemens%20Scholar%20Nationwide-00D9FF?style=for-the-badge&labelColor=1a1a2e&logo=siemens&logoColor=00D9FF" alt="Top 200 - Siemens Scholar Nationwide"/>
   <br/><sub>Siemens India · 2021–2024</sub>
 </td>
 <td align="center">
-  <img src="https://img.shields.io/badge/AWARDEE-Robert%20Bosch%20Smart%20Student-FF6B6B?style=for-the-badge&labelColor=1a1a2e&logo=bosch&logoColor=FF6B6B"/>
+  <img src="https://img.shields.io/badge/AWARDEE-Robert%20Bosch%20Smart%20Student-FF6B6B?style=for-the-badge&labelColor=1a1a2e&logo=bosch&logoColor=FF6B6B" alt="Awardee - Robert Bosch Smart Student"/>
   <br/><sub>Bosch Global Software Tech · 2022</sub>
 </td>
 </tr>
 <tr>
 <td align="center">
-  <img src="https://img.shields.io/badge/MR._INTELLECT-GCT%20Coimbatore-7C3AED?style=for-the-badge&labelColor=1a1a2e&logo=graduation-cap&logoColor=7C3AED"/>
+  <img src="https://img.shields.io/badge/MR._INTELLECT-GCT%20Coimbatore-7C3AED?style=for-the-badge&labelColor=1a1a2e&logo=graduation-cap&logoColor=7C3AED" alt="Mr. Intellect - GCT Coimbatore"/>
   <br/><sub>Government College of Technology</sub>
 </td>
 <td align="center">
-  <img src="https://img.shields.io/badge/WINNER-Robotics%20%26%20Automation%20Hackathon-00D9FF?style=for-the-badge&labelColor=1a1a2e&logo=robot&logoColor=00D9FF"/>
+  <img src="https://img.shields.io/badge/WINNER-Robotics%20%26%20Automation%20Hackathon-00D9FF?style=for-the-badge&labelColor=1a1a2e&logo=robot&logoColor=00D9FF" alt="Winner - Robotics and Automation Hackathon"/>
   <br/><sub>National Level</sub>
 </td>
 <td align="center">
-  <img src="https://img.shields.io/badge/FINALIST-Skynet%201.0-FF6B6B?style=for-the-badge&labelColor=1a1a2e&logo=star&logoColor=FF6B6B"/>
+  <img src="https://img.shields.io/badge/FINALIST-Skynet%201.0-FF6B6B?style=for-the-badge&labelColor=1a1a2e&logo=star&logoColor=FF6B6B" alt="Finalist - Skynet 1.0"/>
   <br/><sub>AI/Tech Competition</sub>
 </td>
 </tr>
@@ -373,31 +435,33 @@ print(me.say_hi())
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=KrishnaKumar2002&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=a0aec0&border_radius=10"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=KrishnaKumar2002&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=a0aec0&border_radius=10" alt="Krishna Kumar Manivannan GitHub Stats"/>
 &nbsp;&nbsp;
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrishnaKumar2002&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=a0aec0&border_radius=10"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrishnaKumar2002&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=a0aec0&border_radius=10" alt="Krishna Kumar Manivannan Top Languages"/>
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=KrishnaKumar2002&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF&sideLabels=7dd3fc&dates=a0aec0&border_radius=10"/>
+<img src="https://github-readme-streak-stats.herokuapp.com?user=KrishnaKumar2002&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF&sideLabels=7dd3fc&dates=a0aec0&border_radius=10" alt="Krishna Kumar Manivannan GitHub Streak Stats"/>
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KrishnaKumar2002&bg_color=0D1117&color=00D9FF&line=00D9FF&point=ffffff&area=true&area_color=063d5c&hide_border=true"/>
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Krishna Kumar Manivannan GitHub Profile Details and Contribution Graph"/>
 
 </div>
 
 ---
 
-## 🏅 GitHub Trophies
+## 🏅 GitHub Profile Summary
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=KrishnaKumar2002&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&margin-h=6&column=7"/>
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Krishna Kumar Manivannan GitHub Summary Stats"/>
+&nbsp;&nbsp;
+<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Krishna Kumar Manivannan Productive Coding Time"/>
 
 </div>
 
@@ -426,24 +490,32 @@ print(me.say_hi())
 
 ---
 
+## 🤝 Open to Collaboration & Interaction
+
+I'm always happy to connect, collaborate, and exchange ideas with engineers, researchers, recruiters, and builders—especially around:
+
+- **GenAI, Multi-Agent AI (A2A / MCP / CrewAI), RAG & LLM Engineering**
+- **Cloud-Native DevOps & Observability** (AWS, Podman, Traefik, Prometheus, Loki, Perses)
+- **Full-Stack Product Engineering** (TypeScript, NestJS, AngularJS, React, FastAPI, Python)
+- **XR, Digital Twins, Robotics & Applied ML**
+- **Master's Thesis / Research collaborations, Hackathons, Mentoring & Tech Talks**
+
+---
+
 ## 🌐 Connect With Me
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/krishna-kumar-m">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Krishna Kumar Manivannan on LinkedIn"/>
 </a>
 &nbsp;
 <a href="mailto:krishnamanivannan2002@gmail.com">
-  <img src="https://img.shields.io/badge/Email-krishnamanivannan2002%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-&nbsp;
-<a href="https://krishna-kumar-portfolioshowcase.lovable.app">
-  <img src="https://img.shields.io/badge/Portfolio-Lovable-00D9FF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
+  <img src="https://img.shields.io/badge/Email-krishnamanivannan2002%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Krishna Kumar Manivannan"/>
 </a>
 &nbsp;
 <a href="https://krishnakumarmanivannan.my.canva.site/">
-  <img src="https://img.shields.io/badge/Personal%20Site-Canva-7C3AED?style=for-the-badge&logo=canva&logoColor=white" alt="Personal Site"/>
+  <img src="https://img.shields.io/badge/Portfolio-Canva-7C3AED?style=for-the-badge&logo=canva&logoColor=white" alt="Krishna Kumar Manivannan Portfolio Website on Canva"/>
 </a>
 
 </div>
