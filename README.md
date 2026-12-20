@@ -6,7 +6,7 @@
 <br/>
 
 <!-- TYPING SVG - clean URL, no emoji in lines -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=900&color=00D9FF&center=true&vCenter=true&repeat=true&width=750&height=50&lines=IT+Solution+Expert+%40+Siemens+%F0%9F%9A%80;GenAI+%7C+LLM+%7C+RAG+Pipeline+Builder+%F0%9F%A4%96;Cloud+Native+%7C+AWS+%7C+GCP+%7C+Snowflake+%E2%98%81%EF%B8%8F;XR+%26+Digital+Twin+Developer+%F0%9F%A5%BD;M.Sc.+CS+%40+TU+Dresden+%7C+Apr+2026+%F0%9F%87%A9%F0%9F%87%AA;2x+National+Hackathon+Winner+%F0%9F%8F%86;Making+Machines+Smarter+Every+Day+%E2%9A%A1" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=900&color=00D9FF&center=true&vCenter=true&repeat=true&width=750&height=50&lines=Working+Student+-+SWE+%40+Siemens+%F0%9F%9A%80;M.Sc.+CS+%40+TU+Dresden+%F0%9F%87%A9%F0%9F%87%AA;YETI+Fellow+%F0%9F%8C%9F;GenAI+%7C+LLM+%7C+RAG+%7C+Multi-Agent+AI+%F0%9F%A4%96;Cloud+Native+%7C+AWS+%7C+GCP+%7C+Snowflake+%7C+Podman+%E2%98%81%EF%B8%8F;XR+%26+Digital+Twin+Developer+%F0%9F%A5%BD;2x+National+Hackathon+Winner+%F0%9F%8F%86;Making+Machines+Smarter+Every+Day+%E2%9A%A1" alt="Typing SVG" />
 
 <br/><br/>
 
@@ -24,6 +24,10 @@
 </a>
 &nbsp;&nbsp;
 <img src="https://img.shields.io/badge/TU%20Dresden-M.Sc.%20CS%20%C2%B7%20Apr%202026-FF6B6B?style=for-the-badge&logo=academia&logoColor=white&labelColor=0D1117" alt="TU Dresden"/>
+&nbsp;&nbsp;
+<a href="https://krishnakumarmanivannan.my.canva.site/">
+  <img src="https://img.shields.io/badge/Website-Personal%20Site-00D9FF?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=0D1117" alt="Personal Website"/>
+</a>
 
 <br/><br/>
 
@@ -42,17 +46,21 @@
 class KrishnaKumar:
     """
     Software Engineer · GenAI Builder · XR Innovator
-    Currently: Siemens Ltd. | Next: TU Dresden (from Apr 2026)
+    M.Sc. CS @ TU Dresden | Working Student @ Siemens | YETI Fellow
     """
     def __init__(self):
         self.name        = "Krishna Kumar Manivannan"
-        self.current     = "IT Solution Expert @ Siemens"
-        self.next        = "M.Sc. CS @ TU Dresden (Apr 2026) DE"
-        self.location    = ["Navi Mumbai, India", "Dresden, Germany"]
+        self.current     = ["Working Student - SWE @ Siemens (Munich)",
+                            "YETI Fellowship (Dresden)"]
+        self.previous    = "IT Solution Expert @ Siemens (Navi Mumbai)"
+        self.studies     = "M.Sc. CS @ TU Dresden (Since Apr 2026) DE"
+        self.location    = ["Dresden, Germany", "Munich, Germany"]
         self.education   = "B.E. CSE - GCT Coimbatore | CGPA: 8.98/10"
         self.languages   = ["Tamil", "English", "German", "Hindi"]
-        self.stack       = ["LLMs", "RAG", "LSTM", "React", "AWS",
-                            "Kafka", "Snowflake", "Unity3D", "Docker"]
+        self.stack       = ["LLMs", "RAG", "LSTM", "CrewAI", "React",
+                            "AngularJS", "NestJS", "TypeScript", "Python",
+                            "AWS", "Kafka", "Snowflake", "Unity3D",
+                            "Docker", "Podman", "Traefik", "Prometheus"]
         self.awards      = ["SIH 2022 Winner", "ISRO Hackathon Winner",
                             "Siemens Scholar Top 200", "Bosch Smart Student"]
         self.fun_facts   = ["Cyclist", "Tech Article Reader",
@@ -67,14 +75,16 @@ print(me.say_hi())
 
 <br/>
 
-- 🔭 Currently building **GAVATAR** — Global XR + AI + Digital Twin platform @ Siemens Real Estate
-- 🎓 Starting **M.Sc. Computer Science @ TU Dresden, Germany** from **April 2026** 🇩🇪
-- 🤖 Working with **LLMs (Claude Sonnet, Mistral), RAG, LSTM, Prophet forecasting**
+- 🔭 Currently **Working Student – Software Engineer @ Siemens** (Foundational Technology R&D) modernizing **BEOS** deployment & runtime config
+- 🏗️ Previously built **GAVATAR** — Global XR + AI + Digital Twin platform @ Siemens Real Estate
+- 🌟 **YETI Fellowship** member in Dresden, Germany
+- 🎓 Pursuing **M.Sc. Computer Science @ TU Dresden, Germany** (since **April 2026**) 🇩🇪
+- 🤖 Working with **GenAI, Multi-Agent AI (CrewAI, LangChain), LLMs (Claude Sonnet, Mistral), RAG, LSTM, Prophet forecasting**
 - 🏆 **Winner** — Smart India Hackathon 2022 & India International Space Hackathon (ISRO)
 - 🎖️ **Top 200 Siemens Scholar** nationwide & **Robert Bosch Smart Student Awardee**
 - 📊 Reduced asset downtime by **50%+** with Autoencoder-based anomaly detection @ Siemens
 - 💡 Achieved **92%+ accuracy** in occupancy & energy forecasting across global Siemens sites
-- 📫 **cmkkcse@gmail.com** &nbsp;|&nbsp; 🌐 [Portfolio](https://krishna-kumar-portfolioshowcase.lovable.app)
+- 📫 **krishnamanivannan2002@gmail.com** &nbsp;|&nbsp; **cmkkcse@gmail.com** &nbsp;|&nbsp; 🌐 [Portfolio](https://krishna-kumar-portfolioshowcase.lovable.app) &nbsp;|&nbsp; 🔗 [Personal Site](https://krishnakumarmanivannan.my.canva.site/)
 
 <br clear="right"/>
 
@@ -89,11 +99,16 @@ print(me.say_hi())
 │                                                                              │
 │   TU Dresden, Germany                               Apr 2026 – Ongoing      │
 │   M.Sc. Computer Science  [DE]                                               │
-│   ✦ STARTING APRIL 2026 — Next Chapter Unlocked!                            │
 │                                                                              │
 │   Government College of Technology, Coimbatore      Nov 2021 – Mar 2024     │
 │   B.E. Computer Science & Engineering                                        │
 │   CGPA: 8.98 / 10.0                                                         │
+│                                                                              │
+│   Government College of Engineering, Salem          Oct 2020 – Nov 2021     │
+│   B.E. Computer Science & Engineering                                        │
+│                                                                              │
+│   Velammal Matric. Higher Secondary School, Ponneri 2018 – 2020             │
+│   HSE (Computer Science)                                                     │
 │                                                                              │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -111,13 +126,16 @@ print(me.say_hi())
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 
 ### 🌐 Frontend & Backend
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![AngularJS](https://img.shields.io/badge/AngularJS-E23237?style=for-the-badge&logo=angularjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring_MVC-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
@@ -132,6 +150,7 @@ print(me.say_hi())
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF5733?style=for-the-badge&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude_Sonnet-CC785C?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Mistral](https://img.shields.io/badge/Mistral_AI-FF7000?style=for-the-badge&logoColor=white)
 
@@ -141,8 +160,11 @@ print(me.say_hi())
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Podman](https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white)
+![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge&logo=traefikproxy&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
 
 ### 🥽 XR / 3D / Digital Twins
@@ -154,7 +176,10 @@ print(me.say_hi())
 
 ### 📊 Analytics, DevOps & Tools
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Loki](https://img.shields.io/badge/Grafana_Loki-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Perses](https://img.shields.io/badge/Perses-1D4ED8?style=for-the-badge&logoColor=white)
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -174,14 +199,28 @@ print(me.say_hi())
   TIMELINE OF IMPACT — KRISHNA KUMAR MANIVANNAN
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+ Sep 2026  ┌─────────────────────────────────────────────────────────────
+ Present   │ YETI FELLOWSHIP
+           │ Dresden, Saxony, Germany
+           └─────────────────────────────────────────────────────────────
+
+ Jul 2026  ┌─────────────────────────────────────────────────────────────
+ Present   │ WORKING STUDENT – SOFTWARE ENGINEER @ SIEMENS
+           │ Foundational Technology – R&D · Munich, Bavaria, Germany
+           │ ► Modernizing BEOS deployment & runtime config (TS/NestJS/AngularJS)
+           │ ► Migrating container stack & CLI from Docker to Podman (rootless)
+           │ ► Dynamic Traefik proxy routing & runtime API config (no rebuilds)
+           │ ► Observability: Prometheus, Loki, InfluxDB & Grafana → Perses
+           │ ► UX: response caching, loading states & cross-field validation
+           └─────────────────────────────────────────────────────────────
+
  Apr 2026  ◄━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-           M.Sc. Computer Science — TU Dresden, Germany
-           [ NEXT CHAPTER — UNLOCKING APRIL 2026 ]
+ Ongoing   M.Sc. Computer Science — TU Dresden, Germany
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
  May 2025  ┌─────────────────────────────────────────────────────────────
- Present   │ IT SOLUTION EXPERT @ SIEMENS
+ Apr 2026  │ IT SOLUTION EXPERT @ SIEMENS
            │ Siemens Real Estate · GAVATAR Platform · Navi Mumbai
            │ ► Occupancy Forecasting (LSTM + Prophet)  →  92%+ accuracy
            │ ► LLM RAG Chatbot for occupancy analytics queries
@@ -218,6 +257,11 @@ print(me.say_hi())
  Jan 2024  │ CLOUD / DEVOPS INTERN @ TAASHEE LINUX SERVICES
            └─────────────────────────────────────────────────────────────
 
+ Nov 2022  ┌─────────────────────────────────────────────────────────────
+ Feb 2024  │ TECHNICAL COMMITTEE & WEB DEVELOPER LEAD
+           │ GCT IEEE Student Branch · Coimbatore, Tamil Nadu
+           └─────────────────────────────────────────────────────────────
+
  Jun 2023  ┌─────────────────────────────────────────────────────────────
  Aug 2023  │ SDE INTERN @ SIEMENS TECHNOLOGY, Bengaluru
            │ ► YOLO-based ML Video Analytics for Qatar Smart City
@@ -250,6 +294,7 @@ print(me.say_hi())
 
 | Project | Description | Tech Stack |
 |:--------|:------------|:-----------|
+| ⚙️ **BEOS Modernization @ Siemens** | Runtime configuration & deployment modernization for Building Energy Optimization System (no rebuilds) | TypeScript, NestJS, AngularJS, Podman, Traefik, Prometheus, Loki, InfluxDB, Perses |
 | 🧠 **GAVATAR Digital Twin** | Global cloud-connected XR + AI platform for smart buildings — BIM, AI agents, occupancy forecasting | React, Node.js, APS/ACC, CrewAI, Kafka, Snowflake |
 | 🛡️ **Fileless Malware Detection** | In-memory threat detection via RAM dump analysis, behavior profiling & virtual reboot remediation | Python, PowerShell, Volatility, VBScript, ML |
 | 🗺️ **DigiPIN – Digital Address Code** | Nationwide geolocation address system — adopted by India's Dept. of Post as DigiPIN | Python, Flask, QGIS, GeoJSON, Google Maps API |
@@ -364,10 +409,33 @@ print(me.say_hi())
 | 📷 Image Processing using Matlab | Online | — |
 | 📊 Probability for Data Science | Online | — |
 | 🔍 Search Engine Optimization Tutorial | Online | — |
+| 🔄 Apache Kafka for Absolute Beginners | Online | — |
+| 🐍 Python Programming for Beginners – 100 Easy Steps | Online | — |
+| 📈 Advanced Excel | Online | — |
 
 </div>
 
 ---
 
 ## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/krishna-kumar-m">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="mailto:krishnamanivannan2002@gmail.com">
+  <img src="https://img.shields.io/badge/Email-krishnamanivannan2002%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+&nbsp;
+<a href="https://krishna-kumar-portfolioshowcase.lovable.app">
+  <img src="https://img.shields.io/badge/Portfolio-Lovable-00D9FF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
+</a>
+&nbsp;
+<a href="https://krishnakumarmanivannan.my.canva.site/">
+  <img src="https://img.shields.io/badge/Personal%20Site-Canva-7C3AED?style=for-the-badge&logo=canva&logoColor=white" alt="Personal Site"/>
+</a>
+
+</div>
 
