@@ -294,14 +294,23 @@ print(me.say_hi())
 
 | Project | Description | Tech Stack |
 |:--------|:------------|:-----------|
-| ⚙️ **BEOS Modernization @ Siemens** | Runtime configuration & deployment modernization for Building Energy Optimization System (no rebuilds) | TypeScript, NestJS, AngularJS, Podman, Traefik, Prometheus, Loki, InfluxDB, Perses |
+| ⚙️ **BEOS Modernization @ Siemens** | Modernizing deployment & runtime config for the Building Energy Optimization System (no rebuilds): migrating container stack & CLI from Docker to rootless Podman (health checks, secrets, approved registry), dynamic Traefik proxy routing & runtime config API, auto-discovered Prometheus health metrics with Loki/InfluxDB & Grafana → Perses dashboards, plus response caching, loading states & cross-field validation | TypeScript, NestJS, AngularJS, Podman, Traefik, Prometheus, Loki, InfluxDB, Perses |
 | 🧠 **GAVATAR Digital Twin** | Global cloud-connected XR + AI platform for smart buildings — BIM, AI agents, occupancy forecasting | React, Node.js, APS/ACC, CrewAI, Kafka, Snowflake |
+| 📈 **Occupancy Forecasting & AI Query Assistant** | Multi-level (floor, building, location, country) occupancy forecasting capturing daily/weekly/monthly/yearly seasonality, paired with an LLM + RAG chatbot for natural-language analytics over large occupancy datasets | Python, LSTM, Facebook Prophet, LLM, RAG |
+| ⚡ **Time Series Energy Forecasting** | LSTM models forecasting peak load, energy usage & demand shifting across HVAC and microgrids — achieved 92%+ accuracy for smarter energy planning and lower operational costs | Python, LSTM, Time Series |
+| 🚨 **Asset Anomaly Detection System** | Dynamic Autoencoder-based anomaly detection with adaptive per-parameter thresholding & multi-parameter reconstruction analysis; integrated into a Streamlit app for Excel uploads and interactive reconstruction-error visualizations | Python, Autoencoders, Streamlit |
+| ✅ **Global Data Quality Framework** | Modular, extensible rule-based validation framework across 1,300+ global Siemens sites with serverless batch processing, configurable frequencies & automated ticket/alert generation on violations | Python, AWS Lambda |
+| 🤝 **Customer Visit Flow Automation** | Automated end-to-end customer visit lifecycle — requirement collection, expertise-based task assignment, email & calendar blocking, automated follow-ups, and interactive engagement dashboards | Automation, Email/Calendar APIs, Dashboards |
 | 🛡️ **Fileless Malware Detection** | In-memory threat detection via RAM dump analysis, behavior profiling & virtual reboot remediation | Python, PowerShell, Volatility, VBScript, ML |
 | 🗺️ **DigiPIN – Digital Address Code** | Nationwide geolocation address system — adopted by India's Dept. of Post as DigiPIN | Python, Flask, QGIS, GeoJSON, Google Maps API |
 | 🛰️ **NTRIP Server Caster @ ISRO** | Decimeter-precision GPS via PUB/SUB GNSS streaming with fault-tolerant architecture | Kafka, MQTT, Python, GNSS, GIS |
 | 🤖 **ATS Resume + Interview Bot** | GenAI resume builder + LLM interview bot with multi-skill proctored assessments | Claude Sonnet 3.5, Mistral, AWS Bedrock, FastAPI |
+| 👀 **Malpractice-Free Proctoring System** | Client-side real-time proctoring detecting malpractice directly in the browser with central alert monitoring for live interviews and assessments | TensorFlow.js, JavaScript |
+| 🥽 **XR Multiplayer Onboarding App @ Bosch** | Enterprise multiplayer VR onboarding & induction experience with realistic 3D Meta Avatars, live audio lip-sync, and real-time voice/text collaboration for Bosch NE-EM | Oculus Meta Quest, Photon Engine, C# |
 | 🌍 **Geospatial Optimizer @ ISRO Bhuvan** | Large-scale spatial data catalog & retrieval pipeline for ISRO's Bhuvan platform | QGIS, ArcGIS, Python, OpenStreetMap |
 | 🏙️ **Smart City ML Analytics (Qatar)** | YOLO-based real-time surveillance + edge-deployed fault detection | YOLO, Python, Random Forest, Spring MVC, Java |
+| ⚡ **NX Power Monitoring IoT Add-ons** | Add-on features and ML integration for Siemens NX Power Monitoring IoT application | Java, IoT, ML |
+| 🚄 **Autonomous Train Signal Streaming (France)** | Real-time streaming, integrity tracking & dashboarding for daily autonomous train signal updates (CSV/JSON/logs) uploaded to AWS | Python, PostgreSQL, Kafka, Fluent-bit, Grafana, Splunk, AWS |
 
 </div>
 
